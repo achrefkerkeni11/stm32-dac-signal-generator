@@ -1,0 +1,27 @@
+# Build folders
+Debug/
+Release/
+build/
+dist/
+
+# Object and binary files
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+*.cyclo
+*.d
+*.a
+*.exe
+
+# IDE / OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
